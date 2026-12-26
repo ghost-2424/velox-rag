@@ -1,0 +1,18 @@
+[package]
+name = "velox-rag"
+version = "0.1.0"
+edition = "2021"
+description = "Motor local de búsqueda semántica híbrida y RAG en Rust puro, sin dependencias externas."
+license = "MIT"
+repository = "https://github.com/ghost-2424/velox-rag"
+homepage = "https://ghost-2424.github.io/velox-rag/"
+keywords = ["rag", "search", "bm25", "ai", "local"]
+categories = ["command-line-utilities", "text-processing"]
+
+[dependencies]
+# Cero dependencias externas: 100% Rust estándar.
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
